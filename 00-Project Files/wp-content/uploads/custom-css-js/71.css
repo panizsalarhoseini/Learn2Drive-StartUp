@@ -1,0 +1,88 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* ===== کل پنل ===== */
+.um-pro-panel-wrapper {
+    max-width: 1000px !important;
+    margin: 0 auto !important;
+    padding: 30px 15px !important;
+    font-family: 'Tahoma', sans-serif !important;
+    color: #333 !important;
+}
+
+/* ===== هدر ===== */
+.um-pro-panel-header {
+    text-align: center !important;
+    margin-bottom: 30px !important;
+}
+.um-pro-panel-header .um-pro-avatar img {
+    width: 120px !important;
+    height: 120px !important;
+    border-radius: 50% !important;
+    border: 3px solid #3498db !important;
+    margin-bottom: 15px !important;
+}
+.um-pro-panel-header .um-pro-username {
+    font-size: 24px !important;
+    font-weight: bold !important;
+}
+
+/* ===== کارت‌ها ===== */
+.um-pro-panel-cards {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 20px !important;
+    justify-content: center !important;
+}
+
+.um-pro-card {
+    background-color: #ffffff !important;
+    flex: 1 1 200px !important;
+    max-width: 220px !important;
+    min-width: 180px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+    text-align: center !important;
+    padding: 25px 15px !important;
+    text-decoration: none !important;
+    color: #2c3e50 !important;
+    transition: all 0.3s ease !important;
+}
+
+.um-pro-card:hover {
+    background-color: #3498db !important;
+    color: #ffffff !important;
+    transform: translateY(-5px) !important;
+}
+
+.um-pro-card-icon {
+    font-size: 36px !important;
+    margin-bottom: 12px !important;
+}
+
+.um-pro-card-title {
+    font-size: 18px !important;
+    font-weight: bold !important;
+}
+
+/* کارت خروج */
+.um-pro-card-logout {
+    background-color: #e74c3c !important;
+    color: #ffffff !important;
+}
+.um-pro-card-logout:hover {
+    background-color: #c0392b !important;
+}
+
+/* ===== ریسپانسیو ===== */
+@media (max-width: 768px) {
+    .um-pro-panel-cards {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+    .um-pro-card {
+        max-width: 90% !important;
+    }
+}
+
+</style>
+<!-- end Simple Custom CSS and JS -->

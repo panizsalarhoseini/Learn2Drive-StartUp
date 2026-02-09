@@ -1,0 +1,1863 @@
+# Copyright (C) 2025 misbahwp
+# This file is distributed under the GNU General Public License v3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: LMS Education 7.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/lms-education\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-09-04T06:17:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: lms-education\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "LMS Education"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.misbahwp.com/products/free-education-wordpress-theme"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "LMS Education is a fabulous, elegant, sophisticated, and retina-ready WordPress theme designed for a range of educational and learning management system (LMS) applications. Based on the Bootstrap framework, it is user-friendly and highly customizable. If you know coding, you can add shortcodes to enhance the functionality of your website. This theme is ideal for online learning, education, teaching, tutoring, training centers, universities, colleges, primary and secondary schools, book selling, selling digital courses, tuition, workshops, and other educational institutions. It supports online courses, online education, and digital skills development, making it perfect for course hubs and education LMS platforms. LMS Education is translation-ready with support for RTL layout, and it is built with clean and secure codes for speed optimization, ensuring faster page load times. This theme is based on LearnPress LMS, allowing easy selling and purchasing of courses. It follows to WordPress sanitation requirements, making it compatible with the most recent WordPress versions. With social media integration, you can effortlessly connect your social media pages to your website. It is an SEO-friendly theme that can help your website rank higher in major search engines such as Google. Furthermore, its responsive layout makes it mobile-friendly, fitting nicely on any device screen size. LMS Education is a professional and multipurpose theme, making it ideal for educational websites. It provides many customization possibilities and a user-friendly interface. Try it for yourself to see how versatile and effective it can be in your academy, coaching, education, eLearning, online classes, and other settings."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "misbahwp"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.misbahwp.com/"
+msgstr ""
+
+#: 404.php:6
+#: core/includes/customizer.php:239
+#: core/includes/customizer.php:288
+msgid "404 Not Found"
+msgstr ""
+
+#: 404.php:7
+#: core/includes/customizer.php:255
+msgid "Sorry, no posts matched your criteria."
+msgstr ""
+
+#: archive.php:9
+#: index.php:9
+msgid "Archive Post"
+msgstr ""
+
+#. translators: %s: post title
+#: comments.php:16
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr ""
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:21
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:37
+#: comments.php:51
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:39
+#: comments.php:53
+msgid "Older Comments"
+msgstr ""
+
+#: comments.php:40
+#: comments.php:54
+msgid "Newer Comments"
+msgstr ""
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr ""
+
+#: core/includes/class-upgrade-pro.php:75
+msgid "Upgrade to LMS Educations PRO"
+msgstr ""
+
+#: core/includes/class-upgrade-pro.php:76
+msgid "Unlock premium features: Multiple Sections, Color Pallete, Typography, Premium Support and much more..."
+msgstr ""
+
+#: core/includes/class-upgrade-pro.php:79
+msgid "Get All Themes In Single Pack"
+msgstr ""
+
+#: core/includes/customizer-notice/lms-education-customizer-notify.php:105
+msgid "Activating"
+msgstr ""
+
+#: core/includes/customizer.php:10
+msgid "Adjust Your Logo Size "
+msgstr ""
+
+#: core/includes/customizer.php:23
+msgid "Enable / Disable Site Title and Tagline"
+msgstr ""
+
+#: core/includes/customizer.php:30
+msgid "Site Title Enable / Disable Button"
+msgstr ""
+
+#: core/includes/customizer.php:35
+#: core/includes/customizer.php:48
+#: core/includes/customizer.php:156
+#: core/includes/customizer.php:198
+#: core/includes/customizer.php:762
+#: core/includes/customizer.php:927
+#: core/includes/customizer.php:948
+#: core/includes/customizer.php:1026
+#: core/includes/customizer.php:1039
+#: core/includes/customizer.php:1052
+#: core/includes/customizer.php:1065
+#: core/includes/customizer.php:1219
+#: core/includes/customizer.php:1232
+#: core/includes/customizer.php:1245
+msgid "Enable"
+msgstr ""
+
+#: core/includes/customizer.php:36
+#: core/includes/customizer.php:49
+#: core/includes/customizer.php:157
+#: core/includes/customizer.php:199
+#: core/includes/customizer.php:763
+#: core/includes/customizer.php:928
+#: core/includes/customizer.php:949
+#: core/includes/customizer.php:1027
+#: core/includes/customizer.php:1040
+#: core/includes/customizer.php:1053
+#: core/includes/customizer.php:1066
+#: core/includes/customizer.php:1220
+#: core/includes/customizer.php:1233
+#: core/includes/customizer.php:1246
+msgid "Disable"
+msgstr ""
+
+#: core/includes/customizer.php:43
+msgid "Tagline Enable / Disable Button"
+msgstr ""
+
+#: core/includes/customizer.php:57
+msgid "Typography"
+msgstr ""
+
+#: core/includes/customizer.php:61
+msgid "Typography Option"
+msgstr ""
+
+#: core/includes/customizer.php:68
+#: core/includes/customizer.php:141
+#: core/includes/customizer.php:175
+#: core/includes/customizer.php:219
+#: core/includes/customizer.php:268
+#: core/includes/customizer.php:325
+#: core/includes/customizer.php:366
+#: core/includes/customizer.php:507
+#: core/includes/customizer.php:634
+#: core/includes/customizer.php:739
+#: core/includes/customizer.php:785
+#: core/includes/customizer.php:1003
+#: core/includes/customizer.php:1195
+#: core/includes/customizer.php:1305
+msgid "INFORMATION ABOUT PREMIUM VERSION :-"
+msgstr ""
+
+#: core/includes/customizer.php:69
+#: core/includes/customizer.php:142
+#: core/includes/customizer.php:176
+#: core/includes/customizer.php:220
+#: core/includes/customizer.php:269
+#: core/includes/customizer.php:326
+#: core/includes/customizer.php:367
+#: core/includes/customizer.php:508
+#: core/includes/customizer.php:635
+#: core/includes/customizer.php:740
+#: core/includes/customizer.php:786
+#: core/includes/customizer.php:1004
+#: core/includes/customizer.php:1196
+#: core/includes/customizer.php:1306
+#: core/includes/main.php:58
+msgid "GO TO PREMIUM"
+msgstr ""
+
+#: core/includes/customizer.php:72
+#: core/includes/customizer.php:329
+msgid "<p>1. One Click Demo Importer </p><p>2. More Font Family Options </p><p>3. Color Pallete Setup </p><p>4. Section Reordering Facility</p><p>5. For More Options kindly Go For Premium Version.</p>"
+msgstr ""
+
+#: core/includes/customizer.php:79
+msgid "Heading Of All Sections"
+msgstr ""
+
+#: core/includes/customizer.php:86
+msgid "Heading Typography"
+msgstr ""
+
+#: core/includes/customizer.php:87
+msgid "Select the typography options for your heading."
+msgstr ""
+
+#: core/includes/customizer.php:105
+msgid "Body Content"
+msgstr ""
+
+#: core/includes/customizer.php:112
+msgid "Content Typography"
+msgstr ""
+
+#: core/includes/customizer.php:113
+msgid "Select the typography options for your content."
+msgstr ""
+
+#: core/includes/customizer.php:130
+msgid "Theme Animations"
+msgstr ""
+
+#: core/includes/customizer.php:135
+msgid "Animations"
+msgstr ""
+
+#: core/includes/customizer.php:145
+#: core/includes/customizer.php:179
+#: core/includes/customizer.php:223
+#: core/includes/customizer.php:272
+#: core/includes/customizer.php:370
+#: core/includes/customizer.php:511
+#: core/includes/customizer.php:638
+#: core/includes/customizer.php:743
+#: core/includes/customizer.php:789
+#: core/includes/customizer.php:1007
+#: core/includes/customizer.php:1199
+#: core/includes/customizer.php:1309
+msgid "<p>1. One Click Demo Importer </p><p>2. Color Pallete Setup </p><p>3. Section Reordering Facility</p><p>4. For More Options kindly Go For Premium Version.</p>"
+msgstr ""
+
+#: core/includes/customizer.php:151
+msgid "Turn To Show Animation"
+msgstr ""
+
+#: core/includes/customizer.php:164
+msgid "Theme Dark Mode"
+msgstr ""
+
+#: core/includes/customizer.php:169
+msgid "Dark Mode"
+msgstr ""
+
+#: core/includes/customizer.php:186
+msgid "Dark Appearance"
+msgstr ""
+
+#: core/includes/customizer.php:193
+msgid "Turn To Dark Mode"
+msgstr ""
+
+#: core/includes/customizer.php:207
+msgid "404 Settings / No Result"
+msgstr ""
+
+#: core/includes/customizer.php:213
+msgid "404 Settings"
+msgstr ""
+
+#: core/includes/customizer.php:231
+msgid "404 Heading"
+msgstr ""
+
+#: core/includes/customizer.php:247
+msgid "404 Content"
+msgstr ""
+
+#: core/includes/customizer.php:262
+msgid "No Result Page Settings"
+msgstr ""
+
+#: core/includes/customizer.php:280
+msgid "No Search Result Heading"
+msgstr ""
+
+#: core/includes/customizer.php:296
+msgid "No Search Result Content"
+msgstr ""
+
+#: core/includes/customizer.php:304
+#: nothing-found.php:6
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: core/includes/customizer.php:313
+msgid "Theme Options"
+msgstr ""
+
+#: core/includes/customizer.php:319
+msgid "Global Color"
+msgstr ""
+
+#: core/includes/customizer.php:336
+msgid "Here you can change your theme color on one click."
+msgstr ""
+
+#: core/includes/customizer.php:343
+msgid "choose your First Color"
+msgstr ""
+
+#: core/includes/customizer.php:351
+msgid "Choose Your Second Color"
+msgstr ""
+
+#: core/includes/customizer.php:359
+msgid "Additional Settings"
+msgstr ""
+
+#: core/includes/customizer.php:376
+msgid "Here you can enable or disable your scroller."
+msgstr ""
+
+#: core/includes/customizer.php:385
+msgid "Alignment for Scroll To Top"
+msgstr ""
+
+#: core/includes/customizer.php:390
+msgid "Left"
+msgstr ""
+
+#: core/includes/customizer.php:391
+msgid "Center"
+msgstr ""
+
+#: core/includes/customizer.php:392
+msgid "Right"
+msgstr ""
+
+#: core/includes/customizer.php:400
+msgid "Select Appropriate Scroll Top Icon"
+msgstr ""
+
+#: core/includes/customizer.php:410
+msgid "Menus Text Transform"
+msgstr ""
+
+#: core/includes/customizer.php:413
+#: core/includes/customizer.php:428
+#: core/includes/customizer.php:474
+#: core/includes/customizer.php:487
+#: core/includes/customizer.php:603
+#: core/includes/customizer.php:616
+#: core/includes/customizer.php:687
+#: core/includes/customizer.php:705
+#: core/includes/customizer.php:718
+#: core/includes/customizer.php:1152
+#: core/includes/customizer.php:1167
+#: core/includes/customizer.php:1342
+msgid "Choose an option"
+msgstr ""
+
+#: core/includes/customizer.php:415
+msgid "CAPITALISE"
+msgstr ""
+
+#: core/includes/customizer.php:416
+msgid "UPPERCASE"
+msgstr ""
+
+#: core/includes/customizer.php:417
+msgid "LOWERCASE"
+msgstr ""
+
+#: core/includes/customizer.php:425
+msgid "Menu Transition"
+msgstr ""
+
+#: core/includes/customizer.php:430
+msgid "None"
+msgstr ""
+
+#: core/includes/customizer.php:431
+msgid "Zoom Inn"
+msgstr ""
+
+#: core/includes/customizer.php:440
+msgid "Theme Container Width"
+msgstr ""
+
+#: core/includes/customizer.php:453
+msgid "Here you can enable or disable your Sticky Header."
+msgstr ""
+
+#: core/includes/customizer.php:462
+msgid "Here you can enable or disable your Site Loader."
+msgstr ""
+
+#: core/includes/customizer.php:471
+msgid "Preloader Type"
+msgstr ""
+
+#: core/includes/customizer.php:476
+msgid "Type 1"
+msgstr ""
+
+#: core/includes/customizer.php:477
+msgid "Type 2"
+msgstr ""
+
+#: core/includes/customizer.php:484
+msgid "Page Layout Setting"
+msgstr ""
+
+#: core/includes/customizer.php:489
+#: core/includes/customizer.php:605
+#: core/includes/customizer.php:618
+#: core/includes/customizer.php:689
+#: core/includes/customizer.php:707
+#: core/includes/customizer.php:720
+msgid "Left Sidebar"
+msgstr ""
+
+#: core/includes/customizer.php:490
+#: core/includes/customizer.php:606
+#: core/includes/customizer.php:619
+#: core/includes/customizer.php:690
+#: core/includes/customizer.php:708
+#: core/includes/customizer.php:721
+msgid "Right Sidebar"
+msgstr ""
+
+#: core/includes/customizer.php:491
+msgid "One Column"
+msgstr ""
+
+#: core/includes/customizer.php:500
+msgid "Woocommerce Settings"
+msgstr ""
+
+#: core/includes/customizer.php:517
+msgid "Here you can enable or disable shop page sidebar."
+msgstr ""
+
+#: core/includes/customizer.php:526
+msgid "Here you can enable or disable product page sidebar."
+msgstr ""
+
+#: core/includes/customizer.php:535
+msgid "Here you can enable or disable your related products."
+msgstr ""
+
+#: core/includes/customizer.php:544
+msgid "Product Per Row"
+msgstr ""
+
+#: core/includes/customizer.php:558
+msgid "Product Per Page"
+msgstr ""
+
+#: core/includes/customizer.php:572
+msgid "Related Product Per Column"
+msgstr ""
+
+#: core/includes/customizer.php:586
+msgid "Related Product Per Page"
+msgstr ""
+
+#: core/includes/customizer.php:600
+msgid "Shop Page Layout Setting"
+msgstr ""
+
+#: core/includes/customizer.php:613
+msgid "Product Page Layout Setting"
+msgstr ""
+
+#: core/includes/customizer.php:627
+msgid "Post Settings"
+msgstr ""
+
+#: core/includes/customizer.php:644
+msgid "Archive Post Page Element Reordering"
+msgstr ""
+
+#: core/includes/customizer.php:645
+msgid "This setting is not favorable with post format."
+msgstr ""
+
+#: core/includes/customizer.php:649
+msgid "Post Image"
+msgstr ""
+
+#: core/includes/customizer.php:650
+msgid "Post Meta"
+msgstr ""
+
+#: core/includes/customizer.php:651
+msgid "Post Title"
+msgstr ""
+
+#: core/includes/customizer.php:652
+msgid "Post Content"
+msgstr ""
+
+#: core/includes/customizer.php:653
+msgid "Post Button"
+msgstr ""
+
+#: core/includes/customizer.php:661
+msgid "Post Content Range"
+msgstr ""
+
+#: core/includes/customizer.php:675
+msgid "Here you can enable or disable your Pagination."
+msgstr ""
+
+#: core/includes/customizer.php:684
+msgid "Archive Post Sidebar Layout Setting"
+msgstr ""
+
+#: core/includes/customizer.php:691
+#: core/includes/customizer.php:722
+msgid "Three Column"
+msgstr ""
+
+#: core/includes/customizer.php:692
+#: core/includes/customizer.php:723
+msgid "Four Column"
+msgstr ""
+
+#: core/includes/customizer.php:693
+#: core/includes/customizer.php:724
+msgid "Grid Layout Without Sidebar"
+msgstr ""
+
+#: core/includes/customizer.php:694
+#: core/includes/customizer.php:725
+msgid "Grid Layout With Right Sidebar"
+msgstr ""
+
+#: core/includes/customizer.php:695
+#: core/includes/customizer.php:726
+msgid "Grid Layout With Left Sidebar"
+msgstr ""
+
+#: core/includes/customizer.php:702
+msgid "Single Post Sidebar Layout Setting"
+msgstr ""
+
+#: core/includes/customizer.php:715
+msgid "Search Page Sidebar Layout Setting"
+msgstr ""
+
+#: core/includes/customizer.php:732
+msgid "Breadcrumb Settings"
+msgstr ""
+
+#: core/includes/customizer.php:750
+msgid "Enable / Disable Single Page Breadcrumb"
+msgstr ""
+
+#: core/includes/customizer.php:757
+msgid "Breadcrumb Enable / Disable"
+msgstr ""
+
+#: core/includes/customizer.php:771
+msgid "Breadcrumb Separator"
+msgstr ""
+
+#: core/includes/customizer.php:778
+msgid "Header Settings"
+msgstr ""
+
+#: core/includes/customizer.php:797
+#: core/includes/customizer.php:830
+msgid "Choose Your Icon Here"
+msgstr ""
+
+#: core/includes/customizer.php:804
+#: core/includes/customizer.php:837
+msgid "Select Appropriate Icon"
+msgstr ""
+
+#: core/includes/customizer.php:814
+msgid "Phone Number"
+msgstr ""
+
+#: core/includes/customizer.php:847
+msgid "Email Address"
+msgstr ""
+
+#: core/includes/customizer.php:863
+msgid "Button 1 Text"
+msgstr ""
+
+#: core/includes/customizer.php:869
+#: core/includes/customizer.php:895
+msgid "Add Text"
+msgstr ""
+
+#: core/includes/customizer.php:878
+#: core/includes/customizer.php:904
+msgid "Add Link"
+msgstr ""
+
+#: core/includes/customizer.php:889
+msgid "Button 2 Text"
+msgstr ""
+
+#: core/includes/customizer.php:915
+msgid "Enable / Disable Search Box"
+msgstr ""
+
+#: core/includes/customizer.php:922
+msgid "Search Enable / Disable Button"
+msgstr ""
+
+#: core/includes/customizer.php:936
+msgid "Enable / Disable Cart"
+msgstr ""
+
+#: core/includes/customizer.php:943
+msgid "Cart Enable / Disable Button"
+msgstr ""
+
+#: core/includes/customizer.php:957
+#: core/includes/customizer.php:1371
+msgid "Social Media Link"
+msgstr ""
+
+#: core/includes/customizer.php:967
+msgid "Social Icon"
+msgstr ""
+
+#: core/includes/customizer.php:970
+#: core/includes/customizer.php:1384
+msgid "Add New Social Icon"
+msgstr ""
+
+#: core/includes/customizer.php:976
+#: core/includes/customizer.php:1390
+msgid "Icon"
+msgstr ""
+
+#: core/includes/customizer.php:977
+#: core/includes/customizer.php:1391
+msgid "Add the fontawesome class ex: \"fab fa-facebook-f\"."
+msgstr ""
+
+#: core/includes/customizer.php:982
+#: core/includes/customizer.php:1396
+msgid "Social Link"
+msgstr ""
+
+#: core/includes/customizer.php:983
+#: core/includes/customizer.php:1397
+msgid "Add the social icon url here."
+msgstr ""
+
+#: core/includes/customizer.php:996
+msgid " Slider Settings"
+msgstr ""
+
+#: core/includes/customizer.php:1014
+msgid "Enable / Disable Slider"
+msgstr ""
+
+#: core/includes/customizer.php:1021
+#: core/includes/customizer.php:1214
+msgid "Section Enable / Disable"
+msgstr ""
+
+#: core/includes/customizer.php:1034
+msgid "Slide Title Enable / Disable"
+msgstr ""
+
+#: core/includes/customizer.php:1047
+msgid "Slide Text Enable / Disable"
+msgstr ""
+
+#: core/includes/customizer.php:1060
+msgid "Slide Phone Details Enable / Disable"
+msgstr ""
+
+#: core/includes/customizer.php:1074
+msgid "Slider"
+msgstr ""
+
+#: core/includes/customizer.php:1081
+msgid "Number of slides to display"
+msgstr ""
+
+#: core/includes/customizer.php:1094
+msgid "Select the category to show slider ( Image Dimension 1600 x 600 )"
+msgstr ""
+
+#: core/includes/customizer.php:1097
+msgid "Select an category..."
+msgstr ""
+
+#: core/includes/customizer.php:1105
+msgid "Slider Extra Heading"
+msgstr ""
+
+#: core/includes/customizer.php:1113
+msgid "Number Of Text"
+msgstr ""
+
+#: core/includes/customizer.php:1120
+msgid "Slide Content Range"
+msgstr ""
+
+#: core/includes/customizer.php:1134
+msgid "Phone Text"
+msgstr ""
+
+#: core/includes/customizer.php:1149
+msgid "Slider Content Alignment"
+msgstr ""
+
+#: core/includes/customizer.php:1154
+#: core/includes/customizer.php:1344
+msgid "LEFT-ALIGN"
+msgstr ""
+
+#: core/includes/customizer.php:1155
+#: core/includes/customizer.php:1345
+msgid "CENTER-ALIGN"
+msgstr ""
+
+#: core/includes/customizer.php:1156
+#: core/includes/customizer.php:1346
+msgid "RIGHT-ALIGN"
+msgstr ""
+
+#: core/includes/customizer.php:1164
+msgid "Slider Opacity Option"
+msgstr ""
+
+#: core/includes/customizer.php:1169
+#: template-parts/content-grid.php:31
+#: template-parts/content.php:30
+msgid "0"
+msgstr ""
+
+#: core/includes/customizer.php:1170
+msgid "0.1"
+msgstr ""
+
+#: core/includes/customizer.php:1171
+msgid "0.2"
+msgstr ""
+
+#: core/includes/customizer.php:1172
+msgid "0.3"
+msgstr ""
+
+#: core/includes/customizer.php:1173
+msgid "0.4"
+msgstr ""
+
+#: core/includes/customizer.php:1174
+msgid "0.5"
+msgstr ""
+
+#: core/includes/customizer.php:1175
+msgid "0.6"
+msgstr ""
+
+#: core/includes/customizer.php:1176
+msgid "0.7"
+msgstr ""
+
+#: core/includes/customizer.php:1177
+msgid "0.8"
+msgstr ""
+
+#: core/includes/customizer.php:1178
+msgid "0.9"
+msgstr ""
+
+#: core/includes/customizer.php:1179
+msgid "unset"
+msgstr ""
+
+#: core/includes/customizer.php:1188
+msgid "Our Courses Settings"
+msgstr ""
+
+#: core/includes/customizer.php:1207
+msgid "Enable / Disable Our Courses Section"
+msgstr ""
+
+#: core/includes/customizer.php:1227
+msgid "Course Title Enable / Disable"
+msgstr ""
+
+#: core/includes/customizer.php:1240
+msgid "Course Text Enable / Disable"
+msgstr ""
+
+#: core/includes/customizer.php:1254
+msgid "Section Title"
+msgstr ""
+
+#: core/includes/customizer.php:1270
+msgid "Section Text"
+msgstr ""
+
+#: core/includes/customizer.php:1285
+msgid "Number of courses to display"
+msgstr ""
+
+#: core/includes/customizer.php:1298
+msgid "Footer Settings"
+msgstr ""
+
+#: core/includes/customizer.php:1316
+msgid "Footer Copyright Text"
+msgstr ""
+
+#: core/includes/customizer.php:1332
+msgid "Footer Copyright Alignment"
+msgstr ""
+
+#: core/includes/customizer.php:1339
+msgid "Copyright text Alignment"
+msgstr ""
+
+#: core/includes/customizer.php:1355
+msgid "Footer Copyright Background Color"
+msgstr ""
+
+#: core/includes/customizer.php:1362
+msgid "Choose Your Copyright Background Color"
+msgstr ""
+
+#: core/includes/customizer.php:1381
+msgid "Footer Social Icon"
+msgstr ""
+
+#: core/includes/customizer.php:1443
+msgid "Select category to display courses "
+msgstr ""
+
+#. translators: %s: plugin name
+#: core/includes/customizer.php:1458
+msgid "If you want to show all the sections of the FrontPage, please install and activate %s plugin"
+msgstr ""
+
+#: core/includes/customizer.php:1459
+msgid "Kirki Customizer"
+msgstr ""
+
+#: core/includes/customizer.php:1464
+msgid "Recommended Actions"
+msgstr ""
+
+#: core/includes/customizer.php:1465
+msgid "Recommended Plugin"
+msgstr ""
+
+#: core/includes/customizer.php:1466
+msgid "Install and Activate"
+msgstr ""
+
+#: core/includes/customizer.php:1467
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2722
+msgid "Activate"
+msgstr ""
+
+#: core/includes/customizer.php:1468
+msgid "Deactivate"
+msgstr ""
+
+#: core/includes/importer/config.php:36
+#: core/includes/importer/whizzie.php:313
+msgid "Welcome to "
+msgstr ""
+
+#: core/includes/importer/config.php:38
+#: core/includes/importer/whizzie.php:317
+msgid "Start Now"
+msgstr ""
+
+#: core/includes/importer/config.php:43
+#: core/includes/importer/whizzie.php:322
+msgid "Plugins"
+msgstr ""
+
+#: core/includes/importer/config.php:45
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:328
+#: core/includes/importer/whizzie.php:326
+msgid "Install Plugins"
+msgstr ""
+
+#: core/includes/importer/config.php:50
+#: core/includes/importer/whizzie.php:331
+msgid "Demo Importer"
+msgstr ""
+
+#: core/includes/importer/config.php:52
+#: core/includes/importer/whizzie.php:335
+msgid "Import Demo"
+msgstr ""
+
+#: core/includes/importer/config.php:57
+#: core/includes/importer/whizzie.php:340
+msgid "All Done"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:327
+msgid "Install Required Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:330
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:332
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:333
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:334
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:340
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:346
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:352
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:358
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:364
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:370
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:375
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:380
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:385
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:386
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:823
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2529
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3576
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:387
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3155
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:388
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2948
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:390
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:392
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:394
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:396
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:930
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:930
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:933
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:933
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:1117
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2944
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:1978
+msgid "TGMPA v%s"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2269
+#: woocommerce/myaccount/form-login.php:39
+#: woocommerce/myaccount/form-login.php:43
+#: woocommerce/myaccount/form-login.php:79
+#: woocommerce/myaccount/form-login.php:86
+#: woocommerce/myaccount/form-login.php:93
+msgid "Required"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2272
+msgid "Recommended"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2288
+msgid "WordPress Repository"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2291
+msgid "External Source"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2294
+msgid "Pre-Packaged"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2311
+msgid "Not Installed"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2315
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2317
+msgid "Active"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2323
+msgid "Required Update not Available"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2326
+msgid "Requires Update"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2329
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2338
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2384
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2388
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2392
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2396
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2478
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2486
+msgid "Installed version:"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2494
+msgid "Minimum required version:"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2506
+msgid "Available version:"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2529
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2543
+msgid "Plugin"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2544
+msgid "Source"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2545
+msgid "Type"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2549
+msgid "Version"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2550
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2599
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2604
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2610
+msgid "Activate %2$s"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2680
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2713
+msgid "Install"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2719
+msgid "Update"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2753
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2755
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2796
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2798
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2904
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:2930
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3154
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3494
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3497
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3499
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3503
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3505
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3505
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3513
+msgid "Show Details"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3505
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3513
+msgid "Hide Details"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3506
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3508
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3511
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3513
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3514
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: core/includes/importer/tgm/class-tgm-plugin-activation.php:3516
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: core/includes/importer/tgm/tgm.php:6
+msgid "Kirki Customizer Framework"
+msgstr ""
+
+#: core/includes/importer/tgm/tgm.php:12
+msgid "LearnPress"
+msgstr ""
+
+#: core/includes/importer/tgm/tgm.php:18
+msgid "Woocommerce"
+msgstr ""
+
+#: core/includes/importer/tgm/tgm.php:24
+msgid "Mosaic Gallery Advanced Gallery"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:229
+msgid "More Info"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:252
+msgid "Skip"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:376
+msgid "Thank you for choosing this %s Theme. Using this quick setup wizard, you will be able to configure your new website and get it running in just a few minutes. Just follow these simple steps mentioned in the wizard and get started with your website."
+msgstr ""
+
+#: core/includes/importer/whizzie.php:382
+msgid "You may even skip the steps and get back to the dashboard if you have no time at the present moment. You can come back any time if you change your mind."
+msgstr ""
+
+#: core/includes/importer/whizzie.php:396
+msgid "Additional plugins always make your website exceptional. Install these plugins by clicking the install button. You may also deactivate them from the dashboard."
+msgstr ""
+
+#: core/includes/importer/whizzie.php:451
+msgid "This theme supports importing the demo content and adding widgets. Get them installed with the below button. Using the Customizer, it is possible to update or even deactivate them"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:461
+msgid "Awesome! You have Imported Your Website Successfully."
+msgstr ""
+
+#: core/includes/importer/whizzie.php:463
+msgid "FINISH"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:464
+msgid "VISIT SITE"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:510
+msgid "No Slug Found"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:527
+msgid "Activating Plugin"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:542
+msgid "Updating Plugin"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:557
+msgid "Installing Plugin"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:566
+msgid "Success"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:619
+msgid "Home"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:628
+msgid "Blogs"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:639
+#: footer.php:23
+#: sidebar.php:19
+msgid "Pages"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:646
+msgid "About Us"
+msgstr ""
+
+#: core/includes/importer/whizzie.php:653
+msgid "Contact Us"
+msgstr ""
+
+#: core/includes/main.php:39
+msgid "Thanks For Installing "
+msgstr ""
+
+#: core/includes/main.php:41
+msgid "Theme"
+msgstr ""
+
+#: core/includes/main.php:47
+msgid "%s is now installed and ready to use. We've provided some links to get you started."
+msgstr ""
+
+#: core/includes/main.php:55
+msgid "GET STARTED"
+msgstr ""
+
+#: core/includes/main.php:61
+#: core/includes/main.php:136
+msgid "ONE CLICK DEMO IMPORTER"
+msgstr ""
+
+#: core/includes/main.php:66
+msgid "logo"
+msgstr ""
+
+#: core/includes/main.php:78
+msgid "Get Started"
+msgstr ""
+
+#: core/includes/main.php:91
+msgid "https://demo.misbahwp.com/docs/lms-education-free-docs/"
+msgstr ""
+
+#: core/includes/main.php:94
+msgid "https://demo.misbahwp.com/docs/lms-education-pro-docs"
+msgstr ""
+
+#: core/includes/main.php:97
+msgid "https://www.misbahwp.com/products/education-wordpress-theme"
+msgstr ""
+
+#: core/includes/main.php:100
+msgid "https://wordpress.org/support/theme/lms-education"
+msgstr ""
+
+#: core/includes/main.php:103
+msgid "https://wordpress.org/support/theme/lms-education/reviews/#new-post"
+msgstr ""
+
+#: core/includes/main.php:106
+msgid "https://demo.misbahwp.com/lms-education/"
+msgstr ""
+
+#: core/includes/main.php:109
+msgid "https://www.misbahwp.com/products/wordpress-bundle"
+msgstr ""
+
+#: core/includes/main.php:126
+msgid "Documentation"
+msgstr ""
+
+#: core/includes/main.php:127
+msgid "Customize"
+msgstr ""
+
+#: core/includes/main.php:128
+msgid "Support"
+msgstr ""
+
+#: core/includes/main.php:129
+msgid "Review"
+msgstr ""
+
+#: core/includes/main.php:132
+msgid "Welcome! Thank you for choosing "
+msgstr ""
+
+#: core/includes/main.php:132
+msgid "Version: "
+msgstr ""
+
+#: core/includes/main.php:134
+msgid "Import homepage demo in just one click."
+msgstr ""
+
+#: core/includes/main.php:135
+msgid "Get started with the wordpress theme installation"
+msgstr ""
+
+#: core/includes/main.php:150
+msgid "Upgrade to Premium"
+msgstr ""
+
+#: core/includes/main.php:152
+msgid "Discover upgraded pro features with premium version click to upgrade."
+msgstr ""
+
+#: core/includes/main.php:154
+msgid "Go Pro"
+msgstr ""
+
+#: core/includes/main.php:155
+msgid "Live Demo"
+msgstr ""
+
+#: core/includes/main.php:156
+msgid "Pro Docs"
+msgstr ""
+
+#: core/includes/main.php:160
+msgid "Go For Theme Bundle"
+msgstr ""
+
+#: core/includes/main.php:162
+msgid "Get 90+ Perfect WordPress Theme In A Single Package at just $89.\""
+msgstr ""
+
+#: core/includes/main.php:163
+msgid "Get Our Theme Pack of 90+ WordPress Themes At 15% Off"
+msgstr ""
+
+#: core/includes/main.php:163
+msgid "\"Themespack10\""
+msgstr ""
+
+#: core/includes/main.php:165
+msgid "Theme Bundle"
+msgstr ""
+
+#: core/includes/main.php:170
+msgid "Features"
+msgstr ""
+
+#: core/includes/main.php:171
+msgid "Pro"
+msgstr ""
+
+#: core/includes/main.php:172
+msgid "Free"
+msgstr ""
+
+#: core/includes/main.php:175
+msgid "24hrs Priority Support"
+msgstr ""
+
+#: core/includes/main.php:180
+msgid "LearnPress Campatiblity"
+msgstr ""
+
+#: core/includes/main.php:185
+msgid "Kirki Framework"
+msgstr ""
+
+#: core/includes/main.php:190
+msgid "Advance Posttype"
+msgstr ""
+
+#: core/includes/main.php:195
+msgid "One Click Demo Import"
+msgstr ""
+
+#: core/includes/main.php:200
+msgid "Section Reordering"
+msgstr ""
+
+#: core/includes/main.php:205
+msgid "Enable / Disable Option"
+msgstr ""
+
+#: core/includes/main.php:210
+msgid "Multiple Sections"
+msgstr ""
+
+#: core/includes/main.php:215
+msgid "Advance Color Pallete"
+msgstr ""
+
+#: core/includes/main.php:220
+msgid "Advance Widgets"
+msgstr ""
+
+#: core/includes/main.php:225
+msgid "Page Templates"
+msgstr ""
+
+#: core/includes/main.php:230
+msgid "Advance Typography"
+msgstr ""
+
+#: core/includes/main.php:235
+msgid "Section Background Image / Color "
+msgstr ""
+
+#: core/sections/our-courses.php:47
+msgid "Lessons"
+msgstr ""
+
+#: footer.php:13
+#: sidebar.php:9
+msgid "Categories"
+msgstr ""
+
+#: footer.php:33
+#: sidebar.php:29
+msgid "Archives"
+msgstr ""
+
+#: footer.php:46
+msgid "Calendar"
+msgstr ""
+
+#: footer.php:63
+msgid "Education WordPress Theme "
+msgstr ""
+
+#. translators: %s: Misbah WP
+#: footer.php:70
+msgid "by %s"
+msgstr ""
+
+#. translators: %s: WordPress
+#: footer.php:71
+msgid " | Proudly powered by %s"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Front Page Template"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Full Width Template"
+msgstr ""
+
+#: functions.php:139
+msgid "Main menu"
+msgstr ""
+
+#: functions.php:249
+msgid "Pingback:"
+msgstr ""
+
+#: functions.php:250
+#: functions.php:270
+msgid "Edit"
+msgstr ""
+
+#: functions.php:275
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: functions.php:308
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:310
+#: functions.php:322
+#: functions.php:334
+msgid "This sidebar will be shown next to the content."
+msgstr ""
+
+#: functions.php:320
+msgid "Sidebar 2"
+msgstr ""
+
+#: functions.php:332
+msgid "Sidebar 3"
+msgstr ""
+
+#: functions.php:344
+msgid "Footer sidebar"
+msgstr ""
+
+#: functions.php:346
+msgid "This sidebar will be shown next at the bottom of your content."
+msgstr ""
+
+#: functions.php:370
+#: header.php:149
+msgid "View Shopping Cart"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: functions.php:463
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: header.php:24
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:31
+msgid "loading"
+msgstr ""
+
+#: header.php:118
+msgid "Top Menu"
+msgstr ""
+
+#: nothing-found.php:1
+msgid "Nothing Found"
+msgstr ""
+
+#: nothing-found.php:4
+msgid "Ready to publish your first post? Get started here."
+msgstr ""
+
+#: nothing-found.php:9
+msgid "Dont worry&hellip it happens to the best of us."
+msgstr ""
+
+#: nothing-found.php:11
+msgid "Back to Home Page"
+msgstr ""
+
+#: search.php:9
+msgid "Search Result"
+msgstr ""
+
+#: search.php:78
+#: search.php:111
+#: search.php:138
+#: search.php:163
+#: search.php:195
+msgid "You searched: "
+msgstr ""
+
+#: searchform.php:2
+#: sidebar.php:5
+msgid "Type here..."
+msgstr ""
+
+#: searchform.php:3
+#: sidebar.php:6
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:3
+msgid "Search Here"
+msgstr ""
+
+#: single.php:49
+#: single.php:115
+msgid "Related Posts:-"
+msgstr ""
+
+#: single.php:79
+#: single.php:145
+msgid "No related posts found."
+msgstr ""
+
+#: template-parts/content-audio.php:30
+#: template-parts/content-gallery.php:19
+#: template-parts/content-grid.php:32
+#: template-parts/content-image.php:16
+#: template-parts/content-video.php:29
+#: template-parts/content.php:31
+msgid "comments"
+msgstr ""
+
+#: template-parts/content-grid.php:31
+#: template-parts/content.php:30
+msgid "1"
+msgstr ""
+
+#: template-parts/content-grid.php:31
+#: template-parts/content.php:30
+msgid "%"
+msgstr ""
+
+#: template-parts/content-grid.php:52
+#: template-parts/content.php:51
+msgid "Read More"
+msgstr ""
+
+#: template-parts/content-post.php:9
+msgid "Tags:"
+msgstr ""
+
+#: template-parts/pagination.php:3
+msgid "Previous page"
+msgstr ""
+
+#: template-parts/pagination.php:4
+msgid "Next page"
+msgstr ""
+
+#: woocommerce/archive-product.php:27
+msgid "Archive Product Page"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:32
+msgid "Checkout"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:54
+msgid "Your order"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:32
+msgid "Login"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:39
+msgid "Username or email address"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:43
+#: woocommerce/myaccount/form-login.php:93
+msgid "Password"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:51
+msgid "Remember me"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:54
+msgid "Log in"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:57
+msgid "Lost your password?"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:70
+#: woocommerce/myaccount/form-login.php:107
+msgid "Register"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:79
+msgid "Username"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:86
+msgid "Email address"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:99
+msgid "A link to set a new password will be sent to your email address."
+msgstr ""
+
+#: woocommerce/single-product.php:30
+msgid "Single Product Page"
+msgstr ""

@@ -1,0 +1,89 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* ===== کل پنل ===== */
+.um-account-main {
+    max-width: 1000px !important;
+    margin: 0 auto !important;
+    padding: 30px 15px !important;
+    font-family: 'Tahoma', sans-serif !important;
+    color: #333 !important;
+    background-color: #f9f9f9 !important;
+    border-radius: 12px !important;
+}
+
+/* ===== هدر ===== */
+.um-account-user {
+    text-align: center !important;
+    margin-bottom: 30px !important;
+}
+
+.um-account-user img.um-avatar {
+    width: 120px !important;
+    height: 120px !important;
+    border-radius: 50% !important;
+    border: 3px solid #3498db !important;
+    margin-bottom: 15px !important;
+}
+
+.um-account-user .um-user-name {
+    font-size: 24px !important;
+    font-weight: bold !important;
+}
+
+/* ===== کارت‌ها ===== */
+.um-account-content {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 20px !important;
+    justify-content: center !important;
+}
+
+.um-account-content a {
+    background-color: #ffffff !important;
+    flex: 1 1 200px !important;
+    max-width: 220px !important;
+    min-width: 180px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+    text-align: center !important;
+    padding: 25px 15px !important;
+    text-decoration: none !important;
+    color: #2c3e50 !important;
+    transition: all 0.3s ease !important;
+}
+
+.um-account-content a:hover {
+    background-color: #3498db !important;
+    color: #ffffff !important;
+    transform: translateY(-5px) !important;
+}
+
+.um-account-content a.logout {
+    background-color: #e74c3c !important;
+    color: #ffffff !important;
+}
+
+.um-account-content a.logout:hover {
+    background-color: #c0392b !important;
+}
+
+/* ===== آیکون و عنوان کارت‌ها ===== */
+.um-account-content a i {
+    font-size: 36px !important;
+    margin-bottom: 12px !important;
+    display: block;
+}
+
+.um-account-content a span {
+    font-size: 18px !important;
+    font-weight: bold !important;
+}
+
+/* ===== ریسپانسیو ===== */
+@media (max-width: 768px) {
+    .um-account-content {
+        f
+
+
+</style>
+<!-- end Simple Custom CSS and JS -->

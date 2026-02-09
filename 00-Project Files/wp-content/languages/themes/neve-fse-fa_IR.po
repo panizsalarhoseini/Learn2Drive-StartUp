@@ -1,0 +1,560 @@
+# Translation of Themes - Neve FSE in Persian
+# This file is distributed under the same license as the Themes - Neve FSE package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-09-17 08:57:23+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: fa\n"
+"Project-Id-Version: Themes - Neve FSE\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Neve FSE is an experimental sister theme of Neve, for the ones that are ready to go full speed on full site editing, without backwards compatibility code.Neve FSE is a modern, minimalistic theme that is fully compatible with full-site-editing, it offers a range of patterns that make it perfect for simple design is suitable for a wide range of purposes, including blogs, small businesses, startups, agencies, firms, e-commerce shops, personal portfolio sites, and more. It also comes with several style variations to suit your unique aesthetic."
+msgstr "Neve FSE پوسته ای، برگرفته از Neve است، مناسب افرادی که قصد دارند با قابلیت ویرایش کامل سایت پوسته را ویرایش کنند، Neve FSE یک پوسته مدرن و مینیمالیستی و  هماهنگ با نسخه‌های قبلی است و نیز با ویرایشگر کامل سایت سازگاری دارد. این پوسته مجموعه‌ای از الگوها را ارائه می‌دهد که آن را برای طراحی ساده ایده‌آل می‌کند و مناسب برای طیف گسترده‌ای از سایت‌ها، از جمله وبلاگ‌ها، کسب‌وکارهای کوچک، استارتاپ‌ها، آژانس‌ها، شرکت‌ها، فروشگاه‌های آنلاین، نمونه‌کار شخصی و موارد دیگر است. همچنین با چندین تنوع سبک عرضه می‌شود تا با سلیقه خاص شما مطابقت داشته باشد."
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Neve FSE"
+msgstr "Neve FSE"
+
+#: inc/Core.php:127
+msgid "About Page"
+msgstr "برگه درباره ما"
+
+#: inc/Core.php:100
+msgid "Archive Cover"
+msgstr "کاور بایگانی"
+
+#: inc/patterns/layout/contact-section.php:18
+msgid "Columns Section"
+msgstr "بخش ستون ها"
+
+#: inc/patterns/layout/columns-with-services-text.php:18
+msgid "Columns with Services Text"
+msgstr "ستون ها با متن خدمات"
+
+#: inc/Core.php:132
+msgid "Contact Page"
+msgstr "برگه تماس"
+
+#: inc/patterns/layout/faq-section.php:16
+msgid "FAQ Section"
+msgstr "بخش سوالات متداول"
+
+#: inc/patterns/layout/hero-with-feature-columns.php:18
+msgid "Hero section with feature columns"
+msgstr "بخش آغازین (Hero) با قابلیت ستون بندی"
+
+#: inc/patterns/layout/hero-with-text.php:18
+msgid "Hero section with text"
+msgstr "بخش آغازین (Hero) با متن"
+
+#: inc/Core.php:116
+msgid "Homepage 2"
+msgstr "صفحه اصلی 2"
+
+#: inc/Core.php:120
+msgid "Homepage 4"
+msgstr "صفحه اصلی 4"
+
+#: inc/patterns/layout/map-section.php:20
+msgid "Map Section"
+msgstr "بخش نقشه"
+
+#: inc/Core.php:137
+msgid "Portfolio Page"
+msgstr "برگه نمونه کار"
+
+#: inc/Core.php:142
+msgid "Services Page"
+msgstr "برگه خدمات"
+
+#: inc/Core.php:110
+msgid "Single Post Cover"
+msgstr "کاور نوشته تکی"
+
+#: inc/Core.php:106
+msgid "Single Post Cover Boxed"
+msgstr "جعبه کاور نوشته تکی"
+
+#: inc/patterns/layout/columns-testimonials-inv.php:22
+msgid "Three Columns with Testimonials Inverted"
+msgstr "سه ستون با نظرات بصورت معکوس"
+
+#. translators: %s: FSE Design Pack:
+#: inc/Admin.php:102
+msgid "%s Access a collection of 40+ layout patterns ready to import to your website"
+msgstr "بوسیله %s به مجموعه‌ای +40 الگوی چیدمان آماده برای درون‌ریزی به وب‌سایت خود دسترسی پیدا کنید."
+
+#: inc/Admin.php:98
+msgid "Neve FSE recommends"
+msgstr "Neve FSE ییشنهاد می‌دهد"
+
+#: inc/Admin.php:97
+msgid "Dismiss"
+msgstr "لغو"
+
+#: theme.json styles/s1-crayola.json styles/s2-majorelle-blue.json
+#: styles/s3-zomp.json styles/s4-dark-pastel-red.json styles/s5-aztec-gold.json
+#: styles/s6-vivid-red-tangelo.json styles/s7-greenlight.json
+msgctxt "Color name"
+msgid "Accent Secondary"
+msgstr "آکسان ثانویه"
+
+#: inc/Admin.php:225
+msgid "Neve FSE Logo"
+msgstr "آرم Neve FSE"
+
+#: inc/Admin.php:227
+msgid "We value your feedback"
+msgstr "نظرات شما برای ما ارزشمند است"
+
+#: inc/Admin.php:229
+msgid "Thank you for trying Neve FSE. We would love to hear your thoughts on how we can enhance and improve the theme even further. Would you mind taking a moment to share your insights through a quick survey?"
+msgstr "از اینکه Neve FSE را امتحان کردید سپاسگزاریم. ما دوست داریم نظرات شما را در مورد چگونگی بهبود و ارتقای بیشتر این پوسته بدانیم. آیا ممکن است لحظه‌ای وقت بگذارید و نظر خود را از طریق فرم نظرسنجی سریع با ما به اشتراک بگذارید؟"
+
+#: inc/Admin.php:234
+msgid "Take the survey"
+msgstr "در نظرسنجی شرکت کنید"
+
+#: inc/Admin.php:238
+msgid "Maybe later"
+msgstr "شاید بعداً"
+
+#. translators: %s: Otter Blocks
+#: inc/Admin.php:320
+msgid "Activate %s"
+msgstr "%s فعال نمایید."
+
+#. translators: %s: Otter Blocks
+#: inc/Admin.php:322
+msgid "Install & Activate %s"
+msgstr "نصب و فعال‌سازی %s"
+
+#: inc/Admin.php:99 inc/Admin.php:327
+msgid "Learn More"
+msgstr "بیشتر بدانید"
+
+#: inc/Block_Patterns.php:63
+msgid "Neve FSE Patterns"
+msgstr "الگوها Neve FSE"
+
+#: inc/Block_Patterns.php:64
+msgid "Patterns for several sections and components"
+msgstr "الگوها برای بخش‌ها و مؤلفه‌های مختلف"
+
+#: inc/Block_Patterns.php:67
+msgid "Neve FSE Layouts"
+msgstr "چیدمان Neve FSE"
+
+#: inc/Block_Patterns.php:68
+msgid "Full-page layouts that can be used as templates"
+msgstr "چیدمان‌های تمام‌صفحه ، که می‌توان از آن‌ها به عنوان قالب استفاده کرد"
+
+#: inc/Core.php:149
+msgid "Primary Menu"
+msgstr "فهرست اصلی"
+
+#: inc/patterns/layout/boxed-features-1.php:18
+#: inc/patterns/layout/boxed-features-2.php:18
+msgid "Columns with feature boxes"
+msgstr "ستون ها با ویژگی جعبه"
+
+#: inc/patterns/layout/columns-content-images.php:21
+msgid "Columns with content and images"
+msgstr "ستون‌ها با محتوا و تصاویر"
+
+#: inc/patterns/layout/columns-image-and-text-inv.php:20
+msgid "Columns with image and text inverted"
+msgstr "ستون‌ها با تصویر و متن بصورت معکوس"
+
+#: inc/patterns/layout/columns-image-and-text.php:20
+msgid "Columns with image and text"
+msgstr "ستون‌ها با تصویر و متن"
+
+#: inc/patterns/layout/columns-testimonials.php:22
+msgid "Three Columns with Testimonials"
+msgstr "سه ستون با نظرات مشتریان"
+
+#: inc/patterns/layout/columns-text-image.php:20
+msgid "Columns with text and image"
+msgstr "ستون‌ها با متن و تصویر"
+
+#: inc/patterns/layout/columns-with-cards.php:22
+msgid "Columns with cards"
+msgstr "ستون‌ با کارت‌"
+
+#: inc/patterns/layout/columns-with-icons.php:22
+msgid "Columns with icons"
+msgstr "ستون‌ با آیکون‌"
+
+#: inc/patterns/layout/columns-with-services.php:22
+msgid "Columns with Services"
+msgstr "ستون‌های بخش خدمات"
+
+#: inc/patterns/layout/content-with-images.php:22
+msgid "Content with images"
+msgstr "محتوا به‌همراه تصاویر"
+
+#: inc/patterns/layout/cta-dark.php:18
+msgid "Call to Action with Background Color"
+msgstr "اقدام به عمل با رنگ پس‌زمینه"
+
+#: inc/patterns/layout/full-width-columns-content-image.php:20
+#: inc/patterns/layout/full-width-quote.php:18
+msgid "Full-width columns with image and content"
+msgstr "ستون‌های تمام‌عرض براساس تصویر و محتوا"
+
+#: inc/patterns/layout/page-cover-bg-image.php:20
+msgid "Page Cover with background image"
+msgstr "پوشاندن برگه با تصویر زمینه"
+
+#: inc/patterns/layout/page-cover-with-buttons.php:20
+msgid "Page Cover with Buttons"
+msgstr "پوشاندن برگه با دکمه‌ها"
+
+#: inc/patterns/layout/portfolio-columns.php:21
+msgid "Columns with portfolio items"
+msgstr "ستون‌های بخش آیتم‌های نمونه کارها"
+
+#: inc/patterns/layout/pricing-columns.php:18
+msgid "Columns with Pricing"
+msgstr "ستون‌های بخش قیمت"
+
+#: inc/patterns/layout/team-members-columns.php:22
+msgid "Columns with Team members"
+msgstr "ستون‌های بخش اعضای تیم"
+
+#: inc/patterns/loops/post-loop-1.php:16 inc/patterns/loops/post-loop-6.php:16
+msgid "Posts loop grid simple"
+msgstr "شبکه معمول لوپ نوشته‌ها"
+
+#: inc/patterns/loops/post-loop-2.php:16
+msgid "Posts loop grid inverted"
+msgstr "شبکه چرخه نوشته‌ها بصورت معکوس"
+
+#: inc/patterns/loops/post-loop-3.php:16
+msgid "Post cards"
+msgstr "کارت های نوشته"
+
+#: inc/patterns/loops/post-loop-4.php:16 inc/patterns/loops/post-loop-5.php:16
+msgid "Post rows"
+msgstr "ردیف های نوشته"
+
+#: inc/patterns/loops/post-loop-7.php:16
+msgid "Post cards 2"
+msgstr "کارت‌های نوشته۲"
+
+#: inc/patterns/loops/post-loop-8.php:16
+msgid "Posts"
+msgstr "نوشته‌ها"
+
+#: inc/patterns/loops/post-loop-9.php:16
+msgid "Post Covers"
+msgstr "کاور نوشته"
+
+#: inc/patterns/page_titles/page-title-1.php:16
+msgid "Page Title - Simple"
+msgstr "عنوان برگه - ساده"
+
+#: inc/patterns/page_titles/page-title-2.php:16
+msgid "Page Title - Dark"
+msgstr "عنوان برگه - تیره"
+
+#: inc/patterns/page_titles/page-title-3.php:16
+msgid "Page Title - Light"
+msgstr "عنوان برگه - روشن"
+
+#: inc/patterns/page_titles/page-title-4.php:20
+msgid "Page Title - Cover"
+msgstr "عنوان برگه - کاور"
+
+#: inc/patterns/page_titles/page-title-5.php:20
+msgid "Page Title - Cover Boxed"
+msgstr "عنوان برگه - کاور با حاشیه"
+
+#: inc/patterns/templates/archive-cover.php:18
+msgid "Archive (Cover)"
+msgstr "بایگانی(کاور)"
+
+#: inc/Core.php:96 inc/patterns/templates/archive-list.php:18
+msgid "Archive List"
+msgstr "لیست بایگانی"
+
+#: inc/patterns/templates/single-post-cover-boxed.php:18
+msgid "Single Post 2 (Cover Boxed)"
+msgstr "نوشته تکی 2 ( کاور با حاشیه)"
+
+#: inc/patterns/templates/single-post-cover.php:18
+msgid "Single Post 3 (Cover)"
+msgstr "نوشته تکی ۳ (کاور)"
+
+#: styles/s1-crayola.json
+msgctxt "Style variation name"
+msgid "Crayola"
+msgstr "کرایولا"
+
+#: theme.json styles/s1-crayola.json styles/s2-majorelle-blue.json
+#: styles/s3-zomp.json styles/s4-dark-pastel-red.json styles/s5-aztec-gold.json
+#: styles/s6-vivid-red-tangelo.json styles/s7-greenlight.json
+msgctxt "Color name"
+msgid "Background"
+msgstr "زمینه"
+
+#: theme.json styles/s1-crayola.json styles/s2-majorelle-blue.json
+#: styles/s3-zomp.json styles/s4-dark-pastel-red.json styles/s5-aztec-gold.json
+#: styles/s6-vivid-red-tangelo.json styles/s7-greenlight.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr "پیش‌زمینه"
+
+#: theme.json styles/s1-crayola.json styles/s2-majorelle-blue.json
+#: styles/s3-zomp.json styles/s4-dark-pastel-red.json styles/s5-aztec-gold.json
+#: styles/s6-vivid-red-tangelo.json styles/s7-greenlight.json
+msgctxt "Color name"
+msgid "Background Alt"
+msgstr "زمینه جایگزین"
+
+#: theme.json styles/s1-crayola.json styles/s2-majorelle-blue.json
+#: styles/s3-zomp.json styles/s4-dark-pastel-red.json styles/s5-aztec-gold.json
+#: styles/s6-vivid-red-tangelo.json styles/s7-greenlight.json
+msgctxt "Color name"
+msgid "Background Dark"
+msgstr "زمینه تیره"
+
+#: theme.json styles/s1-crayola.json styles/s2-majorelle-blue.json
+#: styles/s3-zomp.json styles/s4-dark-pastel-red.json styles/s5-aztec-gold.json
+#: styles/s6-vivid-red-tangelo.json styles/s7-greenlight.json
+msgctxt "Color name"
+msgid "Foreground Alt"
+msgstr "جایگزین پیش‌زمینه"
+
+#: theme.json styles/s1-crayola.json styles/s2-majorelle-blue.json
+#: styles/s3-zomp.json styles/s4-dark-pastel-red.json styles/s5-aztec-gold.json
+#: styles/s6-vivid-red-tangelo.json styles/s7-greenlight.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "آکسان"
+
+#: styles/s2-majorelle-blue.json
+msgctxt "Style variation name"
+msgid "Majorelle Blue"
+msgstr "آبی ماژورل"
+
+#: styles/s3-zomp.json
+msgctxt "Style variation name"
+msgid "Zomp"
+msgstr "سبز فیروزه‌ای"
+
+#: styles/s4-dark-pastel-red.json
+msgctxt "Style variation name"
+msgid "Dark Pastel Red"
+msgstr "قرمز پاستلی تیره"
+
+#: styles/s5-aztec-gold.json
+msgctxt "Style variation name"
+msgid "Aztec Gold"
+msgstr "طلای آزتک"
+
+#: styles/s6-vivid-red-tangelo.json
+msgctxt "Style variation name"
+msgid "Vivid Red-Tangelo"
+msgstr "قرمز متمایل به نارنجی"
+
+#: styles/s7-greenlight.json
+msgctxt "Style variation name"
+msgid "Greenlight"
+msgstr "سبز روشن"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Albert Sans"
+msgstr "Albert Sans"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Fraunces"
+msgstr "Fraunces"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Hanken Grotesk"
+msgstr "Hanken Grotesk"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Outfit"
+msgstr "Outfit"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Spline Sans"
+msgstr "Spline Sans"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Playfair Display"
+msgstr "نمایش Playfair"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Source Sans Pro"
+msgstr "Source Sans Pro"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Open Sans"
+msgstr "Open Sans"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Figtree"
+msgstr "Figtree"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "کوچک"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr "معمولی"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "متوسط"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "بزرگ"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr "خیلی بزرگ"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr "بسیار بزرگ"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "سربرگ"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header Variation - Centered"
+msgstr "انواع سربرگ - وسط"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header Variation - Button"
+msgstr "انواع سربرگ - دکمه"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header Variation - Hamburger Menu"
+msgstr "انواع سربرگ - فهرست همبرگری"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "پابرگ"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Variation - Site Logo"
+msgstr "انواع پابرگ - آرم سایت"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Variation - 3 Columns"
+msgstr "انواع پابرگ - 3 ستونی"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Variation - 4 Columns"
+msgstr "انواع پابرگ - 4 ستونی"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Variation - 5 Columns"
+msgstr "انواع پابرگ - 5 ستونی"
+
+#. translators: %s message to upgrade PHP to the latest version
+#: functions.php:53
+msgid "Hey, we've noticed that you're running an outdated version of PHP which is no longer supported. Make sure your site is fast and secure, by %1$s. Neve FSE's minimal requirement is PHP%2$s."
+msgstr "ما متوجه شدیم که شما از نسخه قدیمی PHP استفاده می‌کنید . این نسخه دیگر پشتیبانی نمی‌شود. برای اطمینان از سرعت و امنیت سایت خود، %1$s. حداقل نیاز Neve FSE نسخه PHP %2$s است."
+
+#: functions.php:57
+msgid "upgrading PHP to the latest version"
+msgstr "ارتقاء PHP به آخرین نسخه"
+
+#. translators: %s: commands to run the theme
+#: functions.php:106
+msgid "You appear to be running the Neve FSE theme from source code. Please finish installation by running %s."
+msgstr "به نظر می‌رسد که شما در حال اجرای پوسته Neve FSE از طریق کد منبع هستید. لطفاً با اجرای %s نصب را تکمیل کنید."
+
+#: inc/Admin.php:290
+msgid "Activating"
+msgstr "در حال فعال‌سازی"
+
+#: inc/Admin.php:291
+msgid "Installing"
+msgstr "در حال نصب"
+
+#: inc/Admin.php:292
+msgid "Done"
+msgstr "انجام شد"
+
+#: inc/Admin.php:300
+msgid "Otter Blocks preview"
+msgstr "پیش‌نمایش بلوک‌ها اُتِر"
+
+#. translators: %s: Otter Blocks
+#: inc/Admin.php:306
+msgid "Power up your website building experience with %s!"
+msgstr "عملکرد وب‌سایت خود را با استفاده از %s بهبود دهید!"
+
+#: inc/Admin.php:310
+msgid "Otter is a Gutenberg Blocks page builder plugin that adds extra functionality to the WordPress Block Editor (also known as Gutenberg) for a better page building experience without the need for traditional page builders."
+msgstr "اُتِر یک افزونه صفحه ساز با بلوک‌های گوتنبرگ است که قابلیت‌های اضافی به ویرایشگر بلوک وردپرس (که به نام گوتنبرگ نیز شناخته می‌شود) اضافه می‌کند تا تجربه بهتری از ساخت صفحات بدون نیاز به سازندگان صفحات سنتی فراهم کند."
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://themeisle.com/themes/neve-fse/"
+msgstr "https://themeisle.com/themes/neve-fse/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "ThemeIsle"
+msgstr "ThemeIsle"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://themeisle.com"
+msgstr "https://themeisle.com"

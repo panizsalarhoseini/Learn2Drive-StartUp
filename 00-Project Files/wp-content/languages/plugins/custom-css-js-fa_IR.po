@@ -1,0 +1,513 @@
+# Translation of Plugins - Simple Custom CSS and JS - Stable (latest release) in Persian
+# This file is distributed under the same license as the Plugins - Simple Custom CSS and JS - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-04-10 19:37:54+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: fa\n"
+"Project-Id-Version: Plugins - Simple Custom CSS and JS - Stable (latest release)\n"
+
+#: includes/admin-screens.php:1000
+msgid "In the <head> element"
+msgstr "در المان <head>"
+
+#: includes/admin-screens.php:1004
+msgid "In the <footer> element"
+msgstr "در المان <footer>"
+
+#: includes/admin-screens.php:863
+msgid "Fullscreen"
+msgstr "تمام‌صفحه"
+
+#: includes/admin-screens.php:861
+msgid "Beautify Code"
+msgstr "زیباسازی کد"
+
+#: includes/admin-screens.php:863
+msgid "Distraction-free writing mode"
+msgstr "حالت نوشتن بدون حواس‌پرتی"
+
+#: includes/admin-screens.php:1705
+msgid "Editor Shortcuts"
+msgstr "میان‌برهای ویرایشگر"
+
+#: includes/admin-config.php:234
+msgid "Autocomplete in the editor"
+msgstr "تکمیل خودکار در ویرایشگر"
+
+#: includes/admin-screens.php:1180
+msgid "After &lt;body&gt; tag"
+msgstr "بعد از تگ &lt;body&gt;"
+
+#: includes/admin-screens.php:407
+msgid "Unpublished"
+msgstr "منتشرنشده "
+
+#: includes/admin-config.php:258
+msgid "Remove the comments from HTML"
+msgstr "حذف توضیحات (کامنت‌ها) از HTML"
+
+#: includes/admin-addons.php:83
+msgid "Homepage"
+msgstr "صفحۀ اصلی"
+
+#: includes/admin-config.php:214
+msgid "If you use HTML tags in your code (for example "
+msgstr "اگر در کدهای خود از تگ‌های HTML استفاده کرده‌اید (برای مثال"
+
+#: includes/admin-config.php:250
+msgid "Add the \"Web Designer\" role"
+msgstr "افزودن نقش «طراح سایت»"
+
+#: includes/admin-config.php:246
+msgid "By default only the Administrator will be able to publish/edit/delete Custom Codes. By enabling this option there is also a \"Web Designer\" role created which can be assigned to a non-admin user in order to publish/edit/delete Custom Codes."
+msgstr "به‌طور پیش‌فرض، تنها مدیر می‌تواند کدهای سفارشی را منتشر/ویرایش/حذف کند. با فعال کردن این گزینه یک نقش «طراح وب» نیز ایجاد می‌شود که می‌تواند به یک کاربر غیرمدیر اختصاص داده شود تا بتواند کدهای سفارشی را منتشر کند/ویرایش/حذف کند."
+
+#: includes/admin-screens.php:370
+msgid "Published"
+msgstr "منتشرشده"
+
+#. Author of the plugin
+#: custom-css-js.php
+msgid "SilkyPress.com"
+msgstr "SilkyPress.com"
+
+#: includes/admin-config.php:247
+msgid "General Settings"
+msgstr "تنظیمات کلی"
+
+#: includes/admin-config.php:220 includes/admin-screens.php:862
+msgid "Editor Settings"
+msgstr "تنظیمات ویرایشگر"
+
+#: includes/admin-config.php:268
+msgid "Save"
+msgstr "ذخيره"
+
+#: includes/admin-config.php:152
+msgid "Custom CSS & JS Settings"
+msgstr "تنظیمات کدهای JS و CSS سفارشی"
+
+#: includes/admin-screens.php:511
+msgid "Filter Code Type"
+msgstr "فیلتر کردن نوع کد"
+
+#: includes/admin-screens.php:508
+msgid "HTML Codes"
+msgstr "کدهای HTML"
+
+#: includes/admin-screens.php:507
+msgid "JS Codes"
+msgstr "کدهای JS"
+
+#: includes/admin-screens.php:506
+msgid "CSS Codes"
+msgstr "کدهای CSS"
+
+#: includes/admin-screens.php:513
+msgid "All Custom Codes"
+msgstr "همۀ کدهای سفارشی"
+
+#: includes/admin-screens.php:882
+msgid "Last edited on %1$s at %2$s"
+msgstr "آخرین ویرایش: %1$s در %2$s"
+
+#: includes/admin-screens.php:880
+msgid "Last edited by %1$s on %2$s at %3$s"
+msgstr "آخرین ویرایش از سوی %1$s در %2$s در %3$s"
+
+#: includes/admin-screens.php:647
+msgid "Edit HTML Code"
+msgstr "ویرایش کد HTML"
+
+#: includes/admin-screens.php:646
+msgid "Edit JS Code"
+msgstr "ویرایش کد JS"
+
+#: includes/admin-screens.php:645
+msgid "Edit CSS Code"
+msgstr "ویرایش کد CSS"
+
+#: includes/admin-screens.php:250 includes/admin-screens.php:1563
+#: includes/admin-screens.php:1596
+msgid "Deactivate"
+msgstr "غیرفعال کردن"
+
+#: includes/admin-screens.php:249 includes/admin-screens.php:1566
+#: includes/admin-screens.php:1599
+msgid "Activate"
+msgstr "فعال کردن"
+
+#: includes/admin-screens.php:248 includes/admin-screens.php:1598
+msgid "Inactive"
+msgstr "غیرفعال"
+
+#: includes/admin-screens.php:1027
+msgid "On Login Page"
+msgstr "در صفحۀ ورود"
+
+#. Author URI of the plugin
+#: custom-css-js.php
+msgid "https://www.silkypress.com"
+msgstr "https://www.silkypress.com"
+
+#: includes/admin-screens.php:1057 includes/admin-screens.php:1154
+msgid "Priority"
+msgstr "اولویت"
+
+#: includes/admin-screens.php:1044
+msgid "Less"
+msgstr "کمتر"
+
+#: includes/admin-screens.php:1038
+msgid "None"
+msgstr "هیچ‌کدام"
+
+#: includes/admin-screens.php:1033
+msgid "CSS Preprocessor"
+msgstr "پیش‌پردازش CSS"
+
+#: includes/admin-screens.php:1023 includes/admin-screens.php:1127
+msgid "In Admin"
+msgstr "در صفحۀ مدیریت"
+
+#: includes/admin-screens.php:1015 includes/admin-screens.php:1123
+msgid "In Frontend"
+msgstr "در فرانت‌اند"
+
+#: includes/admin-screens.php:1010 includes/admin-screens.php:1118
+msgid "Where in site"
+msgstr "در کجای سایت"
+
+#: includes/admin-screens.php:1108
+msgid "Header"
+msgstr "سربرگ (هدر)"
+
+#: includes/admin-screens.php:1112
+msgid "Footer"
+msgstr "پابرگ (فوتر)"
+
+#: includes/admin-screens.php:995 includes/admin-screens.php:1103
+msgid "Where on page"
+msgstr "در کجای برگه"
+
+#: includes/admin-screens.php:989
+msgid "Internal"
+msgstr "داخلی"
+
+#: includes/admin-screens.php:985
+msgid "External File"
+msgstr "فایل خارجی"
+
+#: includes/admin-screens.php:367
+msgid "Type"
+msgstr "نوع"
+
+#: includes/admin-screens.php:247 includes/admin-screens.php:366
+#: includes/admin-screens.php:1595
+msgid "Active"
+msgstr "فعال"
+
+#: includes/admin-screens.php:352
+msgid "Add HTML code"
+msgstr "افزودن کد HTML"
+
+#: includes/admin-screens.php:351
+msgid "Add JS code"
+msgstr "افزودن کد JS"
+
+#: includes/admin-screens.php:350
+msgid "Add CSS code"
+msgstr "افزودن کد CSS"
+
+#: includes/admin-screens.php:286
+msgid "Options"
+msgstr "تنظیمات"
+
+#: includes/admin-screens.php:110
+msgid "Add Custom HTML"
+msgstr "افزودن HTML سفارشی"
+
+#: includes/admin-screens.php:107
+msgid "Add Custom JS"
+msgstr "افزودن JS سفارشی"
+
+#: includes/admin-screens.php:104
+msgid "Add Custom CSS"
+msgstr "افزودن CSS سفارشی"
+
+#: includes/admin-notices.php:126 includes/admin-notices.php:191
+msgid "Dismiss this notice"
+msgstr "نادیده‌گرفتن این پیام"
+
+#: includes/admin-addons.php:140 includes/admin-addons.php:163
+msgid "Restore"
+msgstr "بازیابی"
+
+#: includes/admin-addons.php:139 includes/admin-addons.php:174
+msgid "Delete"
+msgstr "حذف"
+
+#: includes/admin-addons.php:138 includes/admin-screens.php:369
+msgid "Author"
+msgstr "نویسنده"
+
+#: includes/admin-addons.php:56
+msgid "Code Revisions"
+msgstr "بازنگری‌های کد"
+
+#: includes/admin-addons.php:137
+msgid "Revision"
+msgstr "بازنگری"
+
+#. Plugin Name of the plugin
+#: custom-css-js.php
+msgid "Simple Custom CSS and JS"
+msgstr "کدهای CSS و JS سفارشی ساده"
+
+#: includes/admin-screens.php:1147
+msgid "Both"
+msgstr "هر دو"
+
+#: includes/admin-screens.php:1143
+msgid "Mobile"
+msgstr "تلفن همراه"
+
+#: includes/admin-screens.php:1139
+msgid "Desktop"
+msgstr "دسکتاپ"
+
+#: includes/admin-screens.php:1133
+msgid "On which device"
+msgstr "در چه دستگاهی"
+
+#: includes/admin-screens.php:1071 includes/admin-screens.php:1168
+msgctxt "10 is the lowest priority"
+msgid "10 (lowest)"
+msgstr "10 (کم‌ترین)"
+
+#: includes/admin-screens.php:1062 includes/admin-screens.php:1159
+msgctxt "1 is the highest priority"
+msgid "1 (highest)"
+msgstr "1 (بیشترین)"
+
+#: includes/admin-screens.php:251 includes/admin-screens.php:428
+#: includes/admin-screens.php:1562
+msgid "The code is active. Click to deactivate it"
+msgstr "این کد فعال است؛ برای غیرفعال کردنش کلیک کنید"
+
+#: includes/admin-screens.php:418
+msgid "Y/m/d"
+msgstr "Y/m/d"
+
+#. translators: %s: Human-readable time difference.
+#: includes/admin-screens.php:416
+msgid "%s ago"
+msgstr "%s پیش"
+
+#: includes/admin-screens.php:371
+msgid "Modified"
+msgstr "تغییریافته"
+
+#: includes/admin-screens.php:368
+msgid "Title"
+msgstr "عنوان"
+
+#: includes/admin-addons.php:103
+msgid "Add"
+msgstr "افزودن"
+
+#: includes/admin-addons.php:102
+msgid "Text filter"
+msgstr "فیلتر متن"
+
+#: includes/admin-addons.php:100 includes/admin-addons.php:101
+msgid "URL"
+msgstr "نشانی وب"
+
+#: includes/admin-addons.php:87
+msgid "Not equal to"
+msgstr "برابر نیست با"
+
+#: includes/admin-addons.php:86
+msgid "Is equal to"
+msgstr "برابر است با"
+
+#: includes/admin-install.php:28
+msgctxt "post type general name"
+msgid "Custom Code"
+msgstr "کد سفارشی"
+
+#: includes/admin-addons.php:136 includes/admin-addons.php:169
+msgid "Compare"
+msgstr "مقایسه"
+
+#: includes/admin-addons.php:85
+msgid "Not contains"
+msgstr "شامل نمی‌شود"
+
+#: includes/admin-addons.php:82
+msgid "All Website"
+msgstr "همۀ وبگاه"
+
+#: includes/admin-addons.php:68
+msgid "Preview Changes"
+msgstr "پیش‌نمایش تغییرات"
+
+#: includes/admin-addons.php:55
+msgid "Apply only on these URLs"
+msgstr "اعمال کردن فقط در این نشانی‌های وب"
+
+#: includes/admin-addons.php:54
+msgid "Preview"
+msgstr "پیش‌نمایش"
+
+#: includes/admin-addons.php:42 includes/admin-screens.php:963
+msgid "Available only in <br />Simple Custom CSS and JS Pro"
+msgstr "در دسترس فقط در<br />نسخۀ کامل افزونه"
+
+#: custom-css-js.php:331 includes/admin-config.php:58
+msgid "Settings"
+msgstr "تنظيمات"
+
+#. Description of the plugin
+#: custom-css-js.php
+msgid "Easily add Custom CSS or JS to your website with an awesome editor."
+msgstr "به‌سادگی و با ویرایشگر عالی کدهای CSS و JS را به وبگاه خود اضافه کنید."
+
+#. Plugin URI of the plugin
+#: custom-css-js.php
+msgid "https://wordpress.org/plugins/custom-css-js/"
+msgstr "https://wordpress.org/plugins/custom-css-js/"
+
+#: includes/admin-screens.php:678
+msgid "Code updated"
+msgstr "کد به‌رروز شد"
+
+#: includes/admin-screens.php:625 includes/admin-screens.php:644
+#: includes/admin-screens.php:665
+msgid "Add HTML Code"
+msgstr "افزودن کد HTML"
+
+#: includes/admin-screens.php:624 includes/admin-screens.php:643
+#: includes/admin-screens.php:664
+msgid "Add JS Code"
+msgstr "افزودن کد JS"
+
+#: includes/admin-screens.php:623 includes/admin-screens.php:642
+#: includes/admin-screens.php:663
+msgid "Add CSS Code"
+msgstr "افزودن کد CSS"
+
+#: includes/admin-screens.php:622
+msgid "Custom Code"
+msgstr "کد سفارشی"
+
+#: includes/admin-screens.php:252 includes/admin-screens.php:431
+#: includes/admin-screens.php:1565
+msgid "The code is inactive. Click to activate it"
+msgstr "کد غیرفعال است؛ برای فعال کردنش کلیک کنید"
+
+#: includes/admin-install.php:38
+msgid "Search Custom Code"
+msgstr "جستجوی کدهای سفارشی"
+
+#: includes/admin-install.php:37
+msgid "All Custom Code"
+msgstr "همۀ کدهای سفارشی"
+
+#: includes/admin-install.php:33
+msgid "Add Custom Code"
+msgstr "افزودن کد سفارشی"
+
+#: includes/admin-install.php:32
+msgctxt "add new"
+msgid "Add Custom Code"
+msgstr "افزودن کد سفارشی"
+
+#: includes/admin-install.php:31
+msgctxt "add new on admin bar"
+msgid "Custom Code"
+msgstr "کد سفارشی"
+
+#: includes/admin-install.php:29
+msgctxt "post type singular name"
+msgid "Custom Code"
+msgstr "کد سفارشی"
+
+#: includes/admin-install.php:62
+msgid "Custom CSS and JS code"
+msgstr "کد CSS و JS سفارشی"
+
+#: includes/admin-install.php:41
+msgid "No Custom Code found in Trash."
+msgstr "کد سفارشی در زباله‌دان یافت نشد."
+
+#: includes/admin-install.php:106
+msgid "Web Designer"
+msgstr "طراح سایت"
+
+#: includes/admin-addons.php:89
+msgid "Ends by"
+msgstr "پایان می‌یابد با"
+
+#: includes/admin-addons.php:88
+msgid "Starts with"
+msgstr "شروع می‌شود با"
+
+#: includes/admin-install.php:39
+msgid "Parent Custom Code:"
+msgstr "کد سفارشی مادر"
+
+#: includes/admin-install.php:34
+msgid "New Custom Code"
+msgstr "کد سفارشی جدید"
+
+#: includes/admin-install.php:30
+msgctxt "admin menu"
+msgid "Custom CSS & JS"
+msgstr "کد CSS و JS سفارشی"
+
+#: includes/admin-addons.php:84
+msgid "Contains"
+msgstr "شامل می‌شود"
+
+#: includes/admin-install.php:40
+msgid "No Custom Code found."
+msgstr "کد سفارشی یافت نشد."
+
+#: includes/admin-install.php:36
+msgid "View Custom Code"
+msgstr "مشاهدۀ کد سفارشی"
+
+#: includes/admin-install.php:35
+msgid "Edit Custom Code"
+msgstr "ویرایش کد سفارشی"
+
+#: includes/admin-screens.php:1050
+msgid "Minify the code"
+msgstr "کوچی کردن (مینیفای) کد"
+
+#: includes/admin-screens.php:1345
+msgid "The %s directory could not be created"
+msgstr "امکان ایجاد پوشۀ %s وجود ندارد"
+
+#: includes/admin-screens.php:1357
+msgid "Please run the following command to make the directory writable"
+msgstr "فرمان زیر را اجرا کنید تا پوشه را قابل‌نوشتن کنید"
+
+#: includes/admin-screens.php:1356
+msgid "The %s directory is not writable, therefore the CSS and JS files cannot be saved."
+msgstr "پوشۀ %s قابل‌نوشتن نیست؛ بنابراین امکان ذخیرۀ کد CSS و JS وجود ندارد."
+
+#: includes/admin-screens.php:1346
+msgid "Please run the following commands in order to make the directory"
+msgstr "برای ساختن پوشه لطفاً فرمان‌های زیر را اجرا کنید."
+
+#: includes/admin-screens.php:980
+msgid "Linking type"
+msgstr "نوع ارتباط"
